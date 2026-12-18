@@ -25,3 +25,6 @@ Thumbs.db
 
 # Anciennes ébauches de rapport à la racine (le rapport officiel est dans docs/)
 /Rapport_Projet_JEE_JPA_*.docx
+
+# Archives locales de soumission
+*.zip
